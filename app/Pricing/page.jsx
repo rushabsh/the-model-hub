@@ -1,4 +1,5 @@
 import { ArrowUpRight, Check } from "lucide-react";
+import Link from "next/link";
 
 export default function CoursesSection() {
   const courses = [
@@ -155,8 +156,10 @@ export default function CoursesSection() {
               </div>
 
               {/* CTA Button */}
-              <button
-                className={`
+
+              <Link href="#contact" className="flex items-center gap-2">
+                <button
+                  className={`
                 group w-full py-4 px-6 rounded-full flex items-center justify-between font-semibold transition-all
                 ${
                   course.isHighlight
@@ -164,17 +167,18 @@ export default function CoursesSection() {
                     : "bg-[#1A1A1A] text-white hover:bg-[#252525] border border-gray-800"
                 }
               `}
-              >
-                <span>Get in Touch</span>
-                <div
-                  className={`
-                  w-8 h-8 rounded-full flex items-center justify-center transition-transform group-hover:rotate-45
-                  ${course.isHighlight ? "bg-orange-100" : "bg-white/10"}
-                `}
                 >
-                  <ArrowUpRight size={18} />
-                </div>
-              </button>
+                  <span>Get in Touch</span>
+                  <div
+                    className={`
+                    w-8 h-8 rounded-full flex items-center justify-center transition-transform group-hover:rotate-45
+                    ${course.isHighlight ? "bg-orange-100" : "bg-white/10"}
+                    `}
+                  >
+                    <ArrowUpRight size={18} />
+                  </div>
+                </button>
+              </Link>
             </div>
           ))}
         </div>
