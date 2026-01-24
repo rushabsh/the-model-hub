@@ -8,7 +8,7 @@ import axios from "axios";
 
 export default function ConsistentGridArchives() {
   const [items, setItems] = useState([]);
-
+ 
   const fetchData = async () => {
     try {
       const res = await axios.get("/api/gallery");
